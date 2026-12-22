@@ -35,7 +35,7 @@
     "pillarPhotos": {
       "_note": "各柱の背景写真。src に images/ からのパスを入れると表示、空文字なら黒プレースホルダーのまま",
       "research": {
-        "src": "",
+        "src": "images/img-0368-261222-kkg6.webp",
         "alt": "研究活動の写真"
       },
       "politics": {
